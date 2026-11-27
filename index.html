@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ladylore, développeuse web et mobile en formation full-stack JavaScript.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <title>Ladylore</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/ladylore-favicon.png">
+  <script src="./js/theme.js"></script>
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./js/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu" data-en="Skip to content">Aller au contenu</a>
+  <header class="site-header sticky top-0 z-20 border-b border-line">
+    <div class="page-wrap header-layout">
+      <a class="wordmark inline-flex items-center gap-2" href="#accueil" aria-label="Ladylore, accueil" data-en-label="Ladylore, home">
+        <span class="brand-mark font-mono" aria-hidden="true">&lt;/&gt;</span>
+        <span>Ladylore</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigation principale" data-en-label="Main navigation">
+        <a href="#accueil" aria-current="location" data-en="Home">Accueil</a>
+        <a href="#apropos" data-en="About">À propos</a>
+        <a href="#competences" data-en="Skills">Compétences</a>
+        <a href="#projets" data-en="Projects">Projets</a>
+        <a href="#contact" data-en="Contact">Contact</a>
+      </nav>
+
+      <div class="header-actions flex items-center gap-2">
+        <a class="button button-primary header-contact" href="mailto:lorendoumbe04@gmail.com" data-en="Contact me">Me contacter</a>
+        <button class="icon-button theme-toggle" type="button" id="theme-toggle" aria-label="Activer le mode sombre">
+          <img id="theme-icon" src="./assets/icones/moon-stars.png" width="20" height="20" alt="">
+        </button>
+        <div class="language-switch" role="group" aria-label="Langue" data-en-label="Language">
+          <button type="button" data-language="fr" aria-pressed="true" aria-label="Français">FR</button>
+          <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="icon-button menu-toggle" type="button" id="menu-toggle"
+          aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile">☰</button>
+      </div>
+    </div>
+    <nav id="menu-mobile" class="mobile-nav border-t border-line" aria-label="Navigation mobile" data-en-label="Mobile navigation" hidden>
+      <div class="page-wrap grid py-2">
+        <a href="#accueil" aria-current="location" data-en="Home">Accueil</a>
+        <a href="#apropos" data-en="About">À propos</a>
+        <a href="#competences" data-en="Skills">Compétences</a>
+        <a href="#projets" data-en="Projects">Projets</a>
+        <a href="#contact" data-en="Contact">Contact</a>
+        <a href="mailto:lorendoumbe04@gmail.com" data-en="Contact me">Me contacter</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <!-- Accueil -->
+    <section id="accueil" aria-labelledby="titre-accueil">
+      <div class="page-wrap hero grid items-center gap-10 md:grid-cols-2">
+        <div>
+          <p class="eyebrow hero-label" data-en="Web and mobile developer">Développeuse web et mobile</p>
+          <h1 id="titre-accueil" class="hero-title mt-4">
+            <span data-en="Hi, I’m">Bonjour, je suis</span>
+            <span class="hero-name">Ladylore.</span>
+          </h1>
+          <p class="hero-subtitle mt-4" data-en="I build websites and design mobile interfaces.">Je crée des sites web et je conçois des interfaces mobiles.</p>
+          <p class="body-copy mt-4 max-w-lg text-muted" data-en="I’m training in full-stack JavaScript for web and mobile development. I enjoy taking an idea, designing the interface and bringing it to life on screen.">Je me forme au développement web et mobile full-stack JavaScript. J’aime partir d’une idée, imaginer l’interface et lui donner vie à l’écran.</p>
+          <div class="hero-actions mt-6 flex flex-wrap gap-3">
+            <a class="button button-primary" href="#projets" data-en="See my projects">Voir mes projets</a>
+            <a class="button button-secondary" href="./assets/CV-Ladylore.pdf" download data-en="Download my CV">Télécharger mon CV</a>
+          </div>
+        </div>
+
+        <div class="portrait-stage relative mx-auto w-full">
+          <figure class="portrait-float">
+            <img src="./assets/ladylore.webp" width="900" height="1200" alt="Portrait de Ladylore Epossi Ndoumbe" data-en-alt="Portrait of Ladylore Epossi Ndoumbe" fetchpriority="high">
+          </figure>
+          <div class="code-card">
+            <p class="code-title"><span aria-hidden="true">&lt;/&gt;</span> <span>Code</span></p>
+            <code class="code-body">
+              <span><span class="code-key">const</span> developer = {</span>
+              <span class="code-line"><span class="code-key">name</span>: "Ladylore",</span>
+              <span class="code-line"><span class="code-key">skills</span>: ["JavaScript", "React"],</span>
+              <span class="code-line"><span class="code-key">passion</span>: <span data-en='"Creating digital solutions"'>"Créer des solutions digitales"</span></span>
+              <span>};</span>
+            </code>
+          </div>
+        </div>
+      </div>
+
+      <div class="tech-strip border-y border-line">
+        <div class="page-wrap py-5 sm:py-6">
+          <p class="eyebrow text-muted" data-en="Tools I use">Technologies que j’utilise</p>
+          <ul class="tech-list mt-3 flex flex-wrap gap-3" aria-label="Technologies">
+            <li title="HTML"><img src="./assets/technologies/html5.png" width="28" height="28" alt="HTML"></li>
+            <li title="CSS"><img src="./assets/technologies/css3.png" width="28" height="28" alt="CSS"></li>
+            <li title="Tailwind CSS"><img src="./assets/technologies/tailwindcss.png" width="28" height="28" alt="Tailwind CSS"></li>
+            <li title="JavaScript"><img src="./assets/technologies/javascript.png" width="28" height="28" alt="JavaScript"></li>
+            <li title="Figma"><img src="./assets/technologies/figma.png" width="28" height="28" alt="Figma"></li>
+            <li title="Git"><img src="./assets/technologies/git.png" width="28" height="28" alt="Git"></li>
+            <li title="VS Code"><img src="./assets/technologies/vscode.png" width="28" height="28" alt="VS Code"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="section-space border-b border-line" aria-labelledby="titre-apropos">
+      <div class="page-wrap about-layout grid items-center gap-9 lg:grid-cols-2">
+        <div>
+          <p class="eyebrow section-label" data-en="About me">À propos</p>
+          <h2 id="titre-apropos" class="section-title mt-4" data-en="I’m passionate about creating digital solutions.">Je suis passionnée par la création de solutions digitales.</h2>
+          <p class="body-copy mt-5 max-w-xl text-muted" data-en="I hold a B.Tech in Computer Engineering from Stalwart University Institute. I’m currently in the first year of a master’s in Information Systems Management and Big Data at ESSEC Business School in Douala. Alongside my master’s, I’m training in full-stack JavaScript for web and mobile development.">Diplômée d’un B.Tech en Computer Engineering à Stalwart University Institute, je poursuis un Master 1 en Management des systèmes d’information et Big Data à l’ESSEC Business School de Douala. En parallèle, je me forme au développement web et mobile full-stack JavaScript.</p>
+          <a class="button button-secondary mt-6" href="mailto:lorendoumbe04@gmail.com" data-en="Contact me">Me contacter</a>
+        </div>
+        <dl class="about-stats grid grid-cols-2">
+          <div class="stat"><dt data-en="Internships completed">Stages réalisés</dt><dd>2</dd></div>
+          <div class="stat"><dt id="project-count-label" data-en="Project online">Projet en ligne</dt><dd id="project-count">1</dd></div>
+          <div class="stat"><dt data-en="In progress at ESSEC Douala">En cours à l’ESSEC Douala</dt><dd>M1</dd></div>
+          <div class="stat"><dt data-en="Motivation">Motivation</dt><dd>100 %</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="skills-section section-space border-b border-line" aria-labelledby="titre-competences">
+      <div class="page-wrap">
+        <div class="section-intro mx-auto mb-8 max-w-xl text-center sm:mb-10">
+          <p class="eyebrow section-label" data-en="Skills">Compétences</p>
+          <h2 id="titre-competences" class="section-title mt-3" data-en="The tools I use">Les outils que j’utilise</h2>
+        </div>
+        <ul class="grid gap-x-7 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/html5.png" width="27" height="27" alt=""></span><h3>HTML &amp; CSS</h3><span class="skill-level">68&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/tailwindcss.png" width="27" height="27" alt=""></span><h3>Tailwind CSS</h3><span class="skill-level">68&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/javascript.png" width="27" height="27" alt=""></span><h3>JavaScript</h3><span class="skill-level">68&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/vscode.png" width="27" height="27" alt=""></span><h3>VS Code</h3><span class="skill-level">68&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/git.png" width="27" height="27" alt=""></span><h3>Git &amp; GitHub</h3><span class="skill-level">68&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/figma.png" width="27" height="27" alt=""></span><h3>Figma</h3><span class="skill-level">68&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/mysql.png" width="27" height="27" alt=""></span><h3>MySQL</h3><span class="skill-level">34&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+          <li class="skill">
+            <div class="skill-row"><span class="skill-icon"><img src="./assets/technologies/react.png" width="27" height="27" alt=""></span><h3>React</h3><span class="skill-level">34&nbsp;%</span></div>
+            <div class="skill-track" aria-hidden="true"><span></span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="projects-section section-space border-b border-line" aria-labelledby="titre-projets">
+      <div class="page-wrap">
+        <div class="section-intro mx-auto mb-8 max-w-xl text-center sm:mb-10">
+          <p class="eyebrow section-label" data-en="Featured work">Projets en vedette</p>
+          <h2 id="titre-projets" class="section-title mt-3" data-en="My work">Mes réalisations</h2>
+        </div>
+
+        <div class="projects-grid grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="project-card rounded-2xl border border-line">
+            <div class="project-cover fitness-cover">
+              <span class="fitness-cover-title" aria-hidden="true">FITNESS<span>.</span></span>
+              <img src="./assets/fitness.webp" alt="" width="646" height="637" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3 data-en="Fitness landing page">Landing page Fitness</h3>
+              <p data-en="A fitness website I built during my training. I worked on the page layout and adapted it for phones and desktops.">Une page vitrine de fitness réalisée pendant ma formation. J’ai travaillé sur l’intégration et l’adaptation de la page aux écrans de téléphone et d’ordinateur.</p>
+              <ul class="project-stack" aria-label="Technologies utilisées" data-en-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <a class="button button-primary mt-4 self-start" href="https://first-fitness-landing-page.vercel.app/" target="_blank" rel="noopener noreferrer" data-en="View the site">Voir le site</a>
+            </div>
+          </article>
+
+          <!-- PROJET 2 : retire project-placeholder et aria-hidden.
+               Décommente la photo, le titre, la description et le lien, puis personnalise-les. -->
+          <article class="project-card project-placeholder rounded-2xl border border-line" aria-hidden="true">
+            <div class="project-cover">
+              <!-- <img src="./assets/PHOTO-PROJET-2.webp" alt="Aperçu du projet" loading="lazy"> -->
+            </div>
+            <div class="project-body">
+              <!--
+              <h3>NOM DU PROJET</h3>
+              <p>DESCRIPTION DU PROJET</p>
+              <a class="button button-secondary mt-4 self-start" href="LIEN DU PROJET" target="_blank" rel="noopener noreferrer" data-en="View the site">Voir le site</a>
+              -->
+            </div>
+          </article>
+
+          <!-- PROJET 3 : retire project-placeholder et aria-hidden.
+               Décommente la photo, le titre, la description et le lien, puis personnalise-les. -->
+          <article class="project-card project-placeholder rounded-2xl border border-line" aria-hidden="true">
+            <div class="project-cover">
+              <!-- <img src="./assets/PHOTO-PROJET-3.webp" alt="Aperçu du projet" loading="lazy"> -->
+            </div>
+            <div class="project-body">
+              <!--
+              <h3>NOM DU PROJET</h3>
+              <p>DESCRIPTION DU PROJET</p>
+              <a class="button button-secondary mt-4 self-start" href="LIEN DU PROJET" target="_blank" rel="noopener noreferrer" data-en="View the site">Voir le site</a>
+              -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-space" aria-labelledby="titre-contact">
+      <div class="page-wrap contact-layout grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div>
+          <p class="eyebrow section-label" data-en="Let’s work together">Travaillons ensemble</p>
+          <h2 id="titre-contact" class="section-title mt-4" data-en="Have a project in mind?">Un projet en tête ?</h2>
+          <p class="body-copy mt-4 text-muted" data-en="I’m always happy to discuss new projects and opportunities.">Je suis toujours prête à discuter de nouveaux projets et d’opportunités.</p>
+          <a class="button button-primary mt-5" href="mailto:lorendoumbe04@gmail.com" data-en="Contact me">Me contacter</a>
+        </div>
+
+        <div class="contact-profile rounded-2xl border border-line p-5 sm:p-6">
+          <div class="flex items-center gap-4">
+            <img src="./assets/ladylore.webp" width="900" height="1200" alt="" loading="lazy">
+            <div>
+              <p class="font-bold">Ladylore Epossi Ndoumbe</p>
+              <p class="mt-1 text-muted" data-en="Web and mobile developer">Développeuse web et mobile</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="eyebrow mb-3 text-muted" data-en="Follow me">Suivez-moi</p>
+          <div class="flex flex-wrap gap-2">
+            <a class="social-icon" href="https://github.com/lorendoumbe04-ctrl" aria-label="GitHub">
+              <img class="github-icon" src="./assets/icones/github.png" width="24" height="24" alt="">
+            </a>
+            <a class="social-icon" href="https://www.linkedin.com/in/ladylore-epossi-ndoumbe-920714258?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" aria-label="LinkedIn">
+              <img src="./assets/icones/linkedin.png" width="24" height="24" alt="">
+            </a>
+            <a class="social-icon" href="https://wa.me/message/7R7JWH4P3XWBP1" aria-label="WhatsApp">
+              <img src="./assets/icones/whatsapp.png" width="24" height="24" alt="">
+            </a>
+            <a class="social-icon" href="https://www.facebook.com/share/1F8ErsK1vk/?mibextid=wwXIfr" aria-label="Facebook">
+              <img src="./assets/icones/facebook.png" width="24" height="24" alt="">
+            </a>
+          </div>
+          <address class="mt-4 grid gap-2 not-italic">
+            <a class="contact-link" href="mailto:lorendoumbe04@gmail.com">lorendoumbe04@gmail.com</a>
+            <a class="contact-link" href="https://wa.me/message/7R7JWH4P3XWBP1" target="_blank" rel="noopener noreferrer">+237 658 919 821</a>
+          </address>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line">
+    <div class="page-wrap footer-content flex flex-wrap items-center justify-between gap-x-5 gap-y-3 py-6">
+      <span class="text-muted">© 2026 Ladylore Epossi Ndoumbe</span>
+      <span data-en="Made with ❤️ by Ladylore">Fait avec ❤️ par Ladylore</span>
+    </div>
+  </footer>
+</body>
+</html>
